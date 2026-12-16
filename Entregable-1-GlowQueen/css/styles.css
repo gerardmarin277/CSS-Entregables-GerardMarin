@@ -1,0 +1,319 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: #faf9f6;
+    color: #263f64;
+}
+
+
+
+
+.header {
+    width: 100%;
+    height: 96px;
+    padding: 0 8.3%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    position: relative;
+    z-index: 10;
+}
+
+
+
+.logo{
+    font-size: 28px;
+    font-weight: 700;
+    color: #263f64;
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 46px;
+    list-style: none;
+}
+
+.nav-links a{
+    text-decoration: none;
+    color: #263f64;
+    font-size: 15px;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover{
+    color: #a6d7cb;
+}
+
+
+
+
+.header-buttons {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.icon-link {
+    color: #263f64;
+    display: flex;
+    align-items: center;
+    transition: color 0.3s ease;
+}
+
+.icon-link:hover {
+    color: #80bfb0;
+}
+
+.sign-in {
+    color: #263f64;
+    font-size: 14px;
+    text-decoration: underline;
+    transition: color 0.3s ease;
+}
+
+.sign-in:hover {
+    color: #80bfb0;
+}
+
+.sign-up {
+    background-color: #263f64;
+    color: white;
+    text-decoration: none;
+
+    padding: 16px 34px;
+    border-radius: 40px;
+
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+.sign-up:hover {
+    background-color: #a6d7cb;
+    color: #263f64;
+}
+
+
+
+
+
+.hero {
+    width: 100%;
+    padding: 65px 8.3% 0;
+
+    display: grid;
+    grid-template-columns: 1fr 0.85fr;
+    gap: 40px;
+
+    min-height: 650px;
+    position: relative;
+}
+
+.hero-content {
+    max-width: 650px;
+    position: relative;
+    z-index: 2;
+}
+
+
+
+
+
+
+
+.hero-content h1 {
+    font-size: 52px;
+    line-height: 1.2;
+    font-weight: 700;
+    color: #263f64;
+    margin-bottom: 30px;
+}
+
+.hero-description {
+    font-size: 20px;
+    line-height: 1.6;
+    color: #929292;
+    max-width: 620px;
+    margin-bottom: 45px;
+}
+
+.hero-actions {
+    display: flex;
+    align-items: center;
+    gap: 38px;
+}
+
+.book-button {
+    background-color: #263f64;
+    color: white;
+    text-decoration: none;
+
+    padding: 16px 37px;
+    border-radius: 40px;
+
+    font-size: 15px;
+    transition: all 0.3s ease;
+}
+
+.book-button:hover {
+    background-color: #a6d7cb;
+    color: #263f64;
+}
+
+.watch-button {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+
+    color: #263f64;
+    text-decoration: none;
+    font-size: 15px;
+
+    transition: color 0.3s ease;
+}
+
+.watch-button:hover{
+    color: #80bfb0;
+}
+
+.play-icon{
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+
+
+
+
+.hero-visual {
+    background-color: #a8d8cf;
+    min-height: 610px;
+    position: relative;
+    padding: 20px;
+}
+
+.testimonial {
+    position: absolute;
+    width: 340px;
+    padding: 22px;
+    border-radius: 15px;
+    background-color: rgba(255, 255, 255, 0.65);
+    z-index: 2;
+}
+
+.testimonial-one {
+    top: 220px;
+    right: 35px;
+}
+
+.testimonial-two {
+    top: 440px;
+    right: 155px;
+}
+
+.quote-mark {
+    display: block;
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 0.8;
+    color: #263f64;
+}
+
+.testimonial p {
+    font-size: 15px;
+    line-height: 1.55;
+    color: #17212b;
+    margin-bottom: 12px;
+}
+
+.testimonial h3{
+    font-size: 15px;
+    color: #263f64;
+    font-weight: 700;
+}
+
+
+
+
+.hero-stats {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 20px;
+
+    width: 480px;
+    margin-top: 100px;
+    padding: 25px 30px;
+
+    background-color: white;
+    border-radius: 12px;
+}
+
+.stat {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+
+.stat-icon {
+    width: 56px;
+    height: 56px;
+
+    background-color: #a8d8cf;
+    color: #263f64;
+
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin-bottom: 10px;
+}
+
+
+
+.stat h2{
+    font-size: 38px;
+    font-weight: 700;
+    color: #263f64;
+    margin-bottom: 12px;
+}
+
+.stat p{
+    font-size: 15px;
+    line-height: 1.5;
+    color: #929292;
+}
+
+.hero-model{
+    position: absolute;
+
+    width: 850px;
+    height: auto;
+
+    top: -130px;
+    left: -350px;
+
+    z-index: 1;
+    max-width: none;
+    pointer-events: none;
+}
